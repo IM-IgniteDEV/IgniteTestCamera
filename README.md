@@ -1,5 +1,7 @@
 # IgniteTestCamera
 
+Part of IgniteTestTool: https://ignitedstudios.dev/ignitetesttool - filming docs: https://ignitedstudios.dev/ignitetesttool/wiki/filming
+
 Client-side cinematic camera for a Fabric Minecraft client, driven by IgniteTestTool over a
 localhost socket. It controls the render camera directly (position, yaw, pitch, roll, FOV) at the
 client's real framerate. No protocol packets are sent, so it cannot crash the client the way packet
